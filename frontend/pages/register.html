@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>NoName Library - Registration</title>
+    </head>
+    <body>
+        <header>
+            <a href="../../index.html">Home</a>
+            <a href="./frontend/pages/login.html">Login</a>
+        </header>
+
+        <main>
+            <div>
+                <form action="" method="post">
+                    <label for="email">Email:</label>
+                    <input type="email" id="emailField" name="email" required>
+
+                    <label for="username">Username:</label>
+                    <input type="text" id="userField" name="username" required>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="passField" name="password" required>
+                    
+                    <!-- Dropdown for role selection (Embedded in HTML code) -->
+                    <label for="roleSelect">Role:</label>
+                    <select id="roleSelect" id="roleField" name="role" required>
+                        <option value="">Select a role</option>
+                        <option value="admin">Librarian</option>
+                        <option value="user">Member</option>
+                    </select>
+
+                    <label for="registrationCode">Registration Code:</label>
+                    <input type="text" id="codeField" name="registrationCode" required>
+                    <input type="submit" value="Register">
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <a href="">About</a>
+        </footer>
+    </body>
+</html>
