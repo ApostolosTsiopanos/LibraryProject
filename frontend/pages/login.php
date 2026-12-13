@@ -28,10 +28,10 @@ require __DIR__ . '/shared/header.php'; //'/frontend/pages/shared/header.php';
         <div id="login-container" class="auth">
             <form id="login-form" method="post" action="../../backend/account/login_handler.php">
                 
-                <label for="emailField">Email:</label>
+                <label for="emailField">Email address</label>
                 <input id="emailField" name="email" type="email" placeholder="Enter your email"> <!-- TODO: Change to email -->
 
-                <label for="passField">Password:</label>
+                <label for="passField">Password</label>
                 <input id="passField" name="password" type="password" placeholder="Enter your password">
 
                 <input id="submitButton" type="submit" value="Login">
