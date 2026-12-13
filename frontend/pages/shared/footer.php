@@ -1,6 +1,6 @@
         <footer>
-            <a href="">About</a>
-            <p>&copy; Apostolos Tsiopanos 2026 - CN5006</p>
+            <P>CN5006</P>
+            <p>&copy; Apostolos Tsiopanos 2026</p>
         </footer>
 
         <!-- Includes all page scripts (can be 0 or multiple) -->
