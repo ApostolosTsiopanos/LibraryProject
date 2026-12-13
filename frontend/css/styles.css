@@ -1,0 +1,97 @@
+/* -- CSS Setup that all pages follow: (Fonts, Colors, Sizes) + (Header & Footer) -- */
+
+:root {
+    /* Button Colors */
+    --color-primary: #5A121B;
+    --color-secondary: #EAD3C3; /* Also used by footer */
+    --color-accent: #9FB6CC;
+    --color-highlight: #B5945B;
+    --color-primary-hover: color-mix(in srgb, var(--color-primary) 85%, black);
+
+    /* Background Colors */
+    --color-bg: #FFFFFF;
+    --color-surface: #FAF6F2;
+    
+    /* Text & Borders */
+    --color-text: #2E1A1D;
+    --color-muted: #746B68;
+    --color-border: #DDD6D1;
+
+    /* Fonts */
+
+
+    /* Font sizes */
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-md: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.5rem;
+    --text-2xl: 2rem;
+    --text-3xl: 2.5rem;
+
+    /* Gap */
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2.5rem;
+    --space-2xl: 4rem;
+    --gutter: clamp(1.5rem, 4vw, 3rem);
+
+    /* Corner Radius */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+}
+
+/* -- Link/Url Global style -- */
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--color-highlight);
+    text-underline-offset: 4px;
+}
+
+/* -- Header -- */
+header {
+    background: var(--color-surface);
+
+    display: flex;
+    flex-wrap: wrap;
+    padding: var(--space-lg) var(--gutter);
+    
+
+    /* Split items to the edges & center them inside the border */
+    align-items: center;
+    justify-content: space-between;
+
+    font-size: var(--text-lg);
+    font-weight: 700;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+/* -- Footer -- */
+footer {
+    background-color: var(--color-secondary);
+
+    display: flex;
+    flex-wrap: wrap;
+    padding: var(--space-lg) var(--gutter);
+    border-radius: var(--radius-md);
+    margin-top: auto;
+
+    /* Split items to the edges & center them inside the border */
+    align-items: center;
+    justify-content: space-between;
+    
+    font-size: var(--text-sm);
+}
