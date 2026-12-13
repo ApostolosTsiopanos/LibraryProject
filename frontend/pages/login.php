@@ -29,10 +29,10 @@ require __DIR__ . '/shared/header.php';
             <form id="login-form" method="post" action="../../backend/account/login_handler.php">
                 
                 <label for="emailField">Email address</label>
-                <input id="emailField" name="email" type="email" placeholder="Enter your email"> <!-- TODO: Change to email -->
+                <input id="emailField" name="email" type="email" placeholder="Enter your email" require>
 
                 <label for="passField">Password</label>
-                <input id="passField" name="password" type="password" placeholder="Enter your password">
+                <input id="passField" name="password" type="password" placeholder="Enter your password" require>
 
                 <input id="submitButton" type="submit" value="Login">
 
