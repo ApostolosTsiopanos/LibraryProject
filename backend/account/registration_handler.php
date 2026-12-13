@@ -1,8 +1,8 @@
 <?php
 // -- Include Libraries -- //
-require_once '../config/db_connector.php';
-
-session_start();
+require_once __DIR__ . '/../config/session.php';
+require_once __DIR__ . '/../config/config.php';
+require_once __DIR__ . '/../config/db_connector.php';
 
 // registration requirements
 $availableRoles = ['Librarian', 'Member'];
@@ -55,10 +55,10 @@ $userStmt->bind_param('isss', $roleId, $email, $username, $hashedPassword);
 
 try{
     $userStmt->execute();
-    header('Location: ../../frontend/pages/login.php');
+    header('Location: ' . LOGIN_URL);
 }
 catch (mysqli_sql_exception $ex) {
     echo "error: " . $ex;
-    header('Location: ../../register.html'); //todo: is there any reason to redirect????
+    header('Location: ' . REGISTER_URL);
 }
 exit();
