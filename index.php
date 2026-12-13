@@ -1,7 +1,7 @@
 <?php
 $pageTitle = 'Library - Home';
 $pageStyles = ['styles.css', 'index.css'];
-$pageScripts = [];
+$pageScripts = ['main.js'];
 require __DIR__ . '/frontend/pages/shared/header.php';
 ?>
     <main>
