@@ -13,7 +13,7 @@ $pageTitle = 'Library - Registration';
 $pageStyles = ['styles.css', 'register.css'];
 $pageScripts = ['main.js', 'register.js'];
 
-require __DIR__ . '/shared/header.php'; //'/frontend/pages/shared/header.php';
+require __DIR__ . '/shared/header.php';
 ?>
     <main>
         <div id="registration-container">

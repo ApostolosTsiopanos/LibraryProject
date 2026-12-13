@@ -14,7 +14,7 @@ $pageTitle = "Library - Login";
 $pageStyles = ['styles.css', 'login.css'];
 $pageScripts = ['main.js', 'login.js'];
 
-require __DIR__ . '/shared/header.php'; //'/frontend/pages/shared/header.php';
+require __DIR__ . '/shared/header.php';
 ?>
     <main>
         <!-- Text Container -->

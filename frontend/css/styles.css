@@ -1,4 +1,5 @@
 /* -- CSS Setup that all pages follow: (Fonts, Colors, Sizes) + (Header & Footer) -- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
 
 :root {
     /* Button Colors */
@@ -18,7 +19,8 @@
     --color-border: #DDD6D1;
 
     /* Fonts */
-
+    --font-heading: "Playfair Display", serif;
+    font-family: var(--font-heading);
 
     /* Font sizes */
     --text-xs: 0.75rem;
