@@ -1,0 +1,102 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background: var(--color-bg);
+}
+
+.dashboard-shell {
+    flex: 1;
+    width: calc(100% - var(--gutter) - var(--gutter));
+    max-width: 81rem;
+    margin-inline: auto;
+    padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.dashboard-heading {
+    max-width: 48rem;
+    margin-bottom: var(--space-xl);
+}
+
+.dashboard-heading h1,
+.dashboard-message h1 {
+    margin: 0;
+    color: var(--color-primary);
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.dashboard-heading > p:last-child,
+.dashboard-message > p:not(.eyebrow) {
+    margin: var(--space-md) 0 0;
+    color: var(--color-muted);
+    font-family: Arial, sans-serif;
+    line-height: 1.65;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: var(--space-lg);
+}
+
+.dashboard-card {
+    display: flex;
+    min-height: 12rem;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--space-lg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-highlight);
+    text-decoration: none;
+}
+
+.dashboard-card:focus-visible,
+.dashboard-back-link:focus-visible {
+    outline: 2px solid var(--color-highlight);
+    outline-offset: 3px;
+}
+
+.dashboard-card_title {
+    color: var(--color-primary);
+    font-size: var(--text-xl);
+    font-weight: 700;
+}
+
+.dashboard-card_description {
+    margin-top: var(--space-sm);
+    color: var(--color-muted);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.dashboard-card_link {
+    margin-top: auto;
+    padding-top: var(--space-lg);
+    color: var(--color-primary);
+    font-size: var(--text-sm);
+    font-weight: 700;
+}
+
+.dashboard-message {
+    max-width: 42rem;
+    padding: clamp(1.5rem, 5vw, 3rem);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+}
+
+.dashboard-back-link {
+    display: inline-block;
+    margin-top: var(--space-lg);
+    font-weight: 700;
+}
