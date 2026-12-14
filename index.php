@@ -1,7 +1,7 @@
 <?php
 $pageTitle = 'Library - Home';
 $pageStyles = ['styles.css', 'index.css'];
-$pageScripts = ['main.js'];
+$pageScripts = ['main.js', 'index.js'];
 require __DIR__ . '/frontend/pages/shared/header.php';
 ?>
     <main class="home-page">
@@ -37,4 +37,22 @@ require __DIR__ . '/frontend/pages/shared/header.php';
                 </div>
             </div>
         </section>
+
+        <section class="visit-section" aria-labelledby="visit-title">
+            <div class="section-inner">
+                <p class="eyebrow">Come as you are</p>
+                <h2 id="visit-title">Find your way to a local library.</h2>
+                <div class="visit-section__content">
+                    <div class="visit-section__details">
+                        <h3>Public Central Library of Larissa</h3>
+                        <p>“Konstantinos Koumas”</p>
+                        <address>28ης Οκτωβρίου 9<br>Larissa, Greece</address>
+                        <a class="map-link" href="https://www.openstreetmap.org/?mlat=39.63804&amp;mlon=22.42068#map=17/39.63804/22.42068" target="_blank" rel="noopener noreferrer">Open directions <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div id="library-map" class="map-frame" role="region" aria-label="Map showing the Public Central Library of Larissa"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <?php require __DIR__ . '/frontend/pages/shared/footer.php'; ?>

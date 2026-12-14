@@ -1,4 +1,6 @@
 /* -- Home page styling -- */
+@import url("https://unpkg.com/leaflet@1.9.4/dist/leaflet.css");
+
 body {
     display: flex;
     flex-direction: column;
@@ -120,4 +122,76 @@ body {
     margin: 0;
     color: rgb(255 255 255 / 82%);
     line-height: 1.7;
+}
+
+/* -- Map Section -- */
+.visit-section {
+    padding-block: clamp(3.5rem, 7vw, 6rem);
+    background: var(--color-surface);
+}
+
+.visit-section h2 {
+    margin-bottom: var(--space-xl);
+    font-size: clamp(2rem, 4vw, 3.1rem);
+}
+
+.visit-section__content {
+    display: grid;
+    grid-template-columns: minmax(13rem, 0.8fr) minmax(0, 1.7fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+}
+
+.visit-section__details h3 {
+    margin: 0 0 var(--space-xs);
+    color: var(--color-text);
+    font-size: clamp(1.1rem, 1.7vw, 1.4rem);
+}
+
+.visit-section__details p,
+.visit-section__details address {
+    margin: 0 0 var(--space-md);
+    color: var(--color-muted);
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    color: var(--color-primary);
+    font-size: var(--text-sm);
+    font-weight: 700;
+}
+
+.map-frame {
+    height: clamp(18rem, 34vw, 25rem);
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: #e1e9dc;
+}
+
+/* -- Media Queries -- */
+@media (max-width: 640px) {
+    .home-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .home-hero h1 {
+        max-width: 12ch;
+    }
+
+    .home-hero__image {
+        height: 20rem;
+    }
+
+    .community-section__inner,
+    .visit-section__content {
+        grid-template-columns: 1fr;
+    }
+
+    .community-section__image {
+        order: 2;
+    }
 }
