@@ -5,7 +5,7 @@ require_once __DIR__ . '/../../backend/config/config.php';
 // Prevent login page from loading if user is already logged in
 if (isLoggedIn())
 {
-    header('Location: ' . HOME_URL);
+    header('Location: ' . DASHBOARD_URL);
     exit();
 }
 

@@ -12,7 +12,10 @@ if (!isset($_POST['email'], $_POST['password']))
 }
 
 // Query preparations for user login
-$loginQuery = "SELECT id, username, password, role_id FROM Users WHERE email = ?";
+$loginQuery = "SELECT Users.id, Users.username, Users.password, Users.role_id, Roles.name AS role_name
+               FROM Users
+               INNER JOIN Roles ON Users.role_id = Roles.id
+               WHERE Users.email = ?";
 $result = null;
 
 // User provided credentials
@@ -38,6 +41,7 @@ if ($result != null && $result->num_rows === 1)
         {
             $_SESSION['user_id'] = $user['id'];
             $_SESSION['role_id'] = $user['role_id'];
+            $_SESSION['role_name'] = $user['role_name'];
             $_SESSION['username'] = $user['username'];
 
             header('Location: ' . DASHBOARD_URL); // TODO: add role on redirect??
