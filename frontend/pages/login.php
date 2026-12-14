@@ -38,7 +38,7 @@ require __DIR__ . '/shared/header.php';
 
             </form>
 
-            <p class="signup">New to The Christmas Library? <a href="<?= REGISTER_URL ?>">Create an account</a></p>
+            <p class="signup">New to our Library? <a href="<?= REGISTER_URL ?>">Create an account</a></p>
         </div>
     </main>
 <?php require __DIR__ . '/shared/footer.php'; ?>
